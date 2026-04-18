@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>FTP File Transfer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h2>FTP File Transfer</h2>
+
+        <!-- FTP Login -->
+        <div class="login-box">
+            <input type="text" id="host" placeholder="Host">
+            <input type="text" id="username" placeholder="Username">
+            <input type="password" id="password" placeholder="Password">
+            <button onclick="connectFTP()">Connect</button>
+        </div>
+
+        <!-- File Upload -->
+        <div class="upload-box">
+            <input type="file" id="fileInput">
+            <button onclick="uploadFile()">Upload File</button>
+        </div>
+
+        <!-- File List -->
+        <div class="file-list">
+            <h3>Files on Server</h3>
+            <ul id="files"></ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
